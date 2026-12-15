@@ -5,4 +5,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3099-harshad-number](https://github.com/monika123-git/leetcodeproblems/tree/master/3099-harshad-number) |
+## Array
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/monika123-git/leetcodeproblems/tree/master/0997-find-the-town-judge) |
+## Hash Table
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/monika123-git/leetcodeproblems/tree/master/0997-find-the-town-judge) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/monika123-git/leetcodeproblems/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
