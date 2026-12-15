@@ -1,5 +1,6 @@
 class Solution:
     def sumOfTheDigitsOfHarshadNumber(self, x: int) -> int:
+        
         s=0
         c=x
         while x>0:
