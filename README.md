@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/monika123-git/leetcodeproblems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/monika123-git/leetcodeproblems/tree/master/0997-find-the-town-judge) |
 ## Hash Table
 |  |
@@ -17,4 +18,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/monika123-git/leetcodeproblems/tree/master/0997-find-the-town-judge) |
+## Binary Search
+|  |
+| ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/monika123-git/leetcodeproblems/tree/master/0540-single-element-in-a-sorted-array) |
 <!---LeetCode Topics End-->
